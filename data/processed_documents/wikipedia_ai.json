@@ -1,0 +1,76 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Artificial_intelligence",
+  "domain": "en.wikipedia.org",
+  "crawled_at": "2024-01-30T10:30:00Z",
+  "title": "Artificial intelligence",
+  "original_text_length": 45678,
+  "cleaned_text_length": 42134,
+  "chunking_method": "semantic",
+  "total_chunks": 8,
+  "chunks": [
+    {
+      "id": 1,
+      "index": 0,
+      "text": "Artificial intelligence (AI) is intelligence demonstrated by machines, in contrast to the natural intelligence displayed by humans and animals. Leading AI textbooks define the field as the study of intelligent agents—systems that perceive their environment and take actions that maximize their chance of achieving defined goals.",
+      "length": 287,
+      "token_count": 52,
+      "overlap_with_previous": 0
+    },
+    {
+      "id": 2,
+      "index": 1,
+      "text": "maximize their chance of achieving defined goals. AI has applications in a wide range of fields including medical diagnosis, stock trading, robot control, remote sensing, scientific discovery and video games. However, many AI applications are not perceived as AI: a perception problem. For example, optical character recognition is frequently omitted from things considered as AI.",
+      "length": 312,
+      "token_count": 58,
+      "overlap_with_previous": 20
+    },
+    {
+      "id": 3,
+      "index": 2,
+      "text": "optical character recognition is frequently omitted from things considered as AI. Modern AI is based on machine learning, particularly deep learning. Machine learning is a subset of AI that enables systems to learn and improve from experience without being explicitly programmed.",
+      "length": 276,
+      "token_count": 51,
+      "overlap_with_previous": 15
+    },
+    {
+      "id": 4,
+      "index": 3,
+      "text": "explicitly programmed. Deep learning uses artificial neural networks with multiple layers of abstraction. These networks are inspired by the structure and function of biological neural networks in animal brains. Deep learning has become the dominant approach in modern AI, enabling breakthrough capabilities in computer vision, natural language processing, and game playing.",
+      "length": 321,
+      "token_count": 59,
+      "overlap_with_previous": 18
+    },
+    {
+      "id": 5,
+      "index": 4,
+      "text": "breakthrough capabilities in computer vision, natural language processing, and game playing. AI applications are beginning to be used to help tutors monitor students, encrypt communications, combat sexual exploitation, detect fraud, predict prison recidivism, and manage resources in cities and countries all over the world.",
+      "length": 301,
+      "token_count": 55,
+      "overlap_with_previous": 22
+    },
+    {
+      "id": 6,
+      "index": 5,
+      "text": "manage resources in cities and countries all over the world. The history of artificial intelligence began with classical philosophers who attempted to describe the process of human thinking as the mechanical manipulation of symbols. This work culminated in the formalization of logic by the Greek philosopher Aristotle, whose now-famous syllogisms provided a means of description.",
+      "length": 318,
+      "token_count": 58,
+      "overlap_with_previous": 25
+    },
+    {
+      "id": 7,
+      "index": 6,
+      "text": "whose now-famous syllogisms provided a means of description. The period from 1956 to 1974 is called the Golden Age of AI. The field was founded as an academic discipline in the summer of 1956 at Dartmouth Summer Research Project on Artificial Intelligence. The Dartmouth Summer Research Project was organized by John McCarthy, Marvin Minsky, Claude Shannon, and Nathaniel Rochester.",
+      "length": 325,
+      "token_count": 60,
+      "overlap_with_previous": 20
+    },
+    {
+      "id": 8,
+      "index": 7,
+      "text": "The Dartmouth Summer Research Project was organized by John McCarthy, Marvin Minsky, Claude Shannon, and Nathaniel Rochester. They and their students wrote programs that, for the first time, made machines solve problems heuristically rather than algorithmically. This breakthrough led to the widespread belief that artificial general intelligence was around the corner.",
+      "length": 309,
+      "token_count": 56,
+      "overlap_with_previous": 23
+    }
+  ]
+}

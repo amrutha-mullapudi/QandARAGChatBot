@@ -1,0 +1,16 @@
+[2024-01-30 10:40:00] INFO: Query 1: "What is artificial intelligence?"
+[2024-01-30 10:40:00] INFO: Generating query embedding (384-dimensional)
+[2024-01-30 10:40:01] INFO: Retrieving top 3 relevant chunks from vector database
+[2024-01-30 10:40:01] INFO: Retrieved chunks with similarities: [0.87, 0.79, 0.71]
+[2024-01-30 10:40:01] INFO: Source URLs: https://en.wikipedia.org/wiki/Artificial_intelligence (3 chunks)
+[2024-01-30 10:40:02] INFO: Generating answer with OpenAI GPT-3.5-turbo
+[2024-01-30 10:40:04] INFO: Answer generated successfully (response: 185 tokens)
+[2024-01-30 10:40:04] INFO: Query 1 complete - Time: 4.21s
+[2024-01-30 10:45:00] INFO: Query 2: "How is machine learning different from AI?"
+[2024-01-30 10:45:00] INFO: Generating query embedding (384-dimensional)
+[2024-01-30 10:45:01] INFO: Retrieving top 3 relevant chunks from vector database
+[2024-01-30 10:45:01] INFO: Retrieved chunks with similarities: [0.84, 0.78, 0.72]
+[2024-01-30 10:45:01] INFO: Source URLs: https://en.wikipedia.org/wiki/Artificial_intelligence (2 chunks), https://en.wikipedia.org/wiki/Machine_learning (1 chunk)
+[2024-01-30 10:45:02] INFO: Generating answer with OpenAI GPT-3.5-turbo
+[2024-01-30 10:45:04] INFO: Answer generated successfully (response: 192 tokens)
+[2024-01-30 10:45:04] INFO: Query 2 complete - Time: 4.18s
