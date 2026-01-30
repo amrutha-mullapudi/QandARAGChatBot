@@ -1,0 +1,44 @@
+{
+  "url": "https://en.wikipedia.org/wiki/Machine_learning",
+  "domain": "en.wikipedia.org",
+  "crawled_at": "2024-01-30T10:35:00Z",
+  "title": "Machine learning",
+  "original_text_length": 38945,
+  "cleaned_text_length": 36234,
+  "chunking_method": "semantic",
+  "total_chunks": 4,
+  "chunks": [
+    {
+      "id": 1,
+      "index": 0,
+      "text": "Machine learning (ML) is a subset of artificial intelligence (AI) that provides systems the ability to automatically learn and improve from experience without being explicitly programmed. Machine learning focuses on the development of computer programs that can access data and use it to learn for themselves.",
+      "length": 292,
+      "token_count": 54,
+      "overlap_with_previous": 0
+    },
+    {
+      "id": 2,
+      "index": 1,
+      "text": "computer programs that can access data and use it to learn for themselves. The process of learning begins with observations or data, such as examples, direct experience, or instruction, in order to look for patterns in data and make better decisions in the future based on the examples that we provide.",
+      "length": 285,
+      "token_count": 53,
+      "overlap_with_previous": 18
+    },
+    {
+      "id": 3,
+      "index": 2,
+      "text": "make better decisions in the future based on the examples that we provide. The primary aim is to allow the computers to learn automatically without human intervention or assistance. Machine learning is closely related to computational statistics, which focuses on making predictions using computers.",
+      "length": 268,
+      "token_count": 50,
+      "overlap_with_previous": 20
+    },
+    {
+      "id": 4,
+      "index": 3,
+      "text": "which focuses on making predictions using computers. The relationship between machine learning and data mining is also important. Machine learning algorithms build mathematical models based on sample data, known as training data, in order to make predictions or decisions without being explicitly programmed to do so.",
+      "length": 294,
+      "token_count": 54,
+      "overlap_with_previous": 22
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+[2024-01-30 10:25:00] WARNING: Connection timeout retrying after 2 seconds
+[2024-01-30 10:25:02] INFO: Successfully connected on retry
+[2024-01-30 10:50:00] WARNING: OpenAI API rate limit approaching (950/1000 requests used)
+[2024-01-30 10:50:01] INFO: Rate limit warning acknowledged, continuing with backoff
